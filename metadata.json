@@ -1,0 +1,6 @@
+{
+  "name": "Goodwill Vocational Training Center",
+  "description": "Official website for Goodwill Vocational Training Center, managed by Goodwill Educational Trust (Reg. NCVRT/TN/2418 VTC, New Delhi), offering paramedical, agriculture, hotel management, and beautician diploma programs in Kilkodungalur, Tiruvannamalai District, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
