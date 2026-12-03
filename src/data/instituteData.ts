@@ -54,9 +54,9 @@ export const INSTITUTE_INFO = {
   phones: ['9043968691', '8973214231', '9941695822'],
   primaryWhatsApp: '919043968691',
   address:
-    'No. 292, Vanniyar Street, Kilkodungalur, Tiruvannamalai District, Tamil Nadu – 604403, India.',
+    'No.345 Melmaruvathur Main Road , Kilkodungalur Post, Vandavasi Taluk, Tiruvannamalai District, Tamil Nadu – 604403, India.',
   mapQuery:
-    'No. 292, Vanniyar Street, Kilkodungalur, Tiruvannamalai District, Tamil Nadu 604403, India',
+    'No.345 Melmaruvathur Main Road , Kilkodungalur Post, Vandavasi Taluk, Tiruvannamalai District, Tamil Nadu – 604403, India.',
   heroImage: '/src/assets/images/hero_campus_vocational_1796022916538.jpg',
   facilitiesImage: '/src/assets/images/campus_practical_facilities_1796022919056.jpg',
   logoImage: '/assets/aistudio/5_4351beef.jpeg',
