@@ -91,7 +91,7 @@ export function Footer() {
                 {INSTITUTE_INFO.phones.map((phone) => (
                   <a
                     key={phone}
-                    href={`tel:+91${phone}`}
+                    href={`tel:{phone}`}
                     className="hover:text-white transition-colors"
                   >
                     {phone}
